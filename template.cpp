@@ -10,6 +10,7 @@ typedef vector<ll> vll;
 typedef vector<pii> vpii;
 
 #define fastio ios_base::sync_with_stdio(false); cin.tie(NULL); cout.tie(NULL);
+#define icin(x) int x; cin >> x;
 #define dbg(x) cout << #x << " = " << x << endl;
 #define all(x) (x).begin(), (x).end()
 #define pb push_back
